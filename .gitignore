@@ -1,0 +1,32 @@
+# 1. CHẶN TẤT CẢ TRƯỚC (Để lọc sạch)
+*
+
+# 2. MỞ KHÓA NHỮNG THƯ MỤC THẦY YÊU CẦU (Whitelist)
+!*/
+
+# -- Source code chính --
+!lib/**
+
+# -- Cấu hình & Tài nguyên --
+!pubspec.yaml
+!.env
+!assets/**
+
+# -- Model AI (Nếu có thư mục tên này) --
+!model AI/**
+!models/**
+
+# -- Giữ lại file gitignore này --
+!.gitignore
+
+# 3. CHẶN CỤ THỂ CÁC THƯ MỤC PLATFORM (Cho chắc ăn)
+android/
+ios/
+web/
+linux/
+windows/
+macos/
+test/
+build/
+.dart_tool/
+.idea/

@@ -1,0 +1,51 @@
+name: nguyen_hoai_thoai
+description: "App diem danh nhan vien"
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  qr_flutter: ^4.1.0
+  flutter:
+    sdk: flutter
+
+  # --- CÁC GÓI CẦN THẲNG HÀNG VỚI flutter (LÙI RA NGOÀI) ---
+
+  # 1. Gọi API và xử lý dữ liệu
+  http: ^1.2.0
+  flutter_dotenv: ^5.1.0  # Quản lý link API
+  shared_preferences: ^2.2.2 # Lưu Token đăng nhập
+  jwt_decoder: ^2.0.1 # Giải mã Token xem quyền Admin/User
+
+  # 2. Giao diện & Tiện ích
+  intl: ^0.19.0 # Định dạng ngày giờ (cho bảng công)
+
+  # 3. Tính năng Điểm danh (Quan trọng)
+  mobile_scanner: ^6.0.4 # Quét mã QR (Cách 1)
+  local_auth: ^2.2.0 # Vân tay/FaceID (Cách 2 - Sinh trắc học)
+
+  cupertino_icons: ^1.0.8
+  google_sign_in: ^6.2.1
+  flutter_nfc_kit: ^3.4.2
+  fl_chart: ^0.66.0
+  camera: ^0.10.5+9
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  gal: ^2.3.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0 # (Lưu ý: version lints thường thấp hơn 6.0, mình để 3.0 cho an toàn, nếu 6.0 lỗi thì hạ xuống nhé)
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+
